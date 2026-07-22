@@ -1,0 +1,26 @@
+{
+  "name": "luminary-blogs-backend",
+  "version": "1.0.0",
+  "description": "Luminary Blogs Backend API Server with Express, Firebase & JWT Auth",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js",
+    "verify": "node tests/verify-api.js"
+  },
+  "keywords": ["express", "firebase", "jwt", "blog-api", "luminary-blogs"],
+  "author": "Luminary Team",
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "express-rate-limit": "^7.3.1",
+    "firebase-admin": "^12.2.0",
+    "helmet": "^7.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "xss-clean": "^0.1.4"
+  }
+}
